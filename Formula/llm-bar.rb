@@ -9,9 +9,9 @@
 class LlmBar < Formula
   desc "LLM pager kit for a 640x172 ESP32-S3 bar, with travel-bar, a bus pager"
   homepage "https://github.com/MaverickHQ/llm-bar"
-  url "https://github.com/MaverickHQ/llm-bar/releases/download/v1.0.0-rc.2/llm-bar-1.0.0-rc.2-darwin-arm64.tar.gz"
-  sha256 "2f606e2af9a3dd1f95c52d5f7e8d2e5530f656be759fe95035b46343913a4300"
-  version "1.0.0-rc.2"
+  url "https://github.com/MaverickHQ/llm-bar/releases/download/v1.0.0/llm-bar-1.0.0-darwin-arm64.tar.gz"
+  sha256 "80e7150f3fc6b4410ffff2719b79eb559bdca9126be6bd8980497dbe1934d470"
+  version "1.0.0"
   # llm-bar's own licence. The archive's licenses/ and THIRD_PARTY.md hold the
   # third-party software's, libssh's LGPL-2.1 among them; the release carries
   # libssh's source.
@@ -20,8 +20,8 @@ class LlmBar < Formula
   # Built by the release workflow on macOS 15 (Sequoia), Apple Silicon, and
   # published with the release, so brew install needs no Command Line Tools.
   bottle do
-    root_url "https://github.com/MaverickHQ/llm-bar/releases/download/v1.0.0-rc.2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "79e0f694725ad600d3ede1ccc289e356274381c7c3320510719c8b3d182d9586"
+    root_url "https://github.com/MaverickHQ/llm-bar/releases/download/v1.0.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "92e1231b23ded29640710b78ed959b54dd3f78e74d2b070f115f1d3e355a4603"
   end
 
   # llm-bar is built for macOS on Apple Silicon only.
